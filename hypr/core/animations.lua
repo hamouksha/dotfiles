@@ -160,11 +160,11 @@ hl.animation({ leaf = "layersOut", enabled = false, speed = 3, spring = "springS
 -- Fade
 hl.animation({ leaf = "fade", enabled = true, speed = 2.5, bezier = "easeInOutSine" })
 hl.animation({ leaf = "fadeIn", enabled = true, speed = 2.0, bezier = "easeOutSine" })
-hl.animation({ leaf = "fadeOut", enabled = true, speed = 1.5, bezier = "easeInSine" })
+hl.animation({ leaf = "fadeOut", enabled = true, speed = 1.8, bezier = "easeInSine" })
 
 -- disabled because the shell provide the animations
-hl.animation({ leaf = "fadeLayersIn", enabled = true, speed = 1.79, bezier = "almostLinear" })
-hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 1.39, bezier = "almostLinear" })
+hl.animation({ leaf = "fadeLayersIn", enabled = true, speed = 1.8, bezier = "easeOutQuad" })
+hl.animation({ leaf = "fadeLayersOut", enabled = true, speed = 1.8, bezier = "easeInQuad" })
 
 -- Workspaces
 hl.animation({ leaf = "workspaces", enabled = true, speed = 3.5, spring = "springSnappy", style = "slidefade" })
